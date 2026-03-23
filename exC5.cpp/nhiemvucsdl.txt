@@ -1,0 +1,7 @@
+-TẠ HỒNG Thắng:vẽ MÔ HÌNH ERD,XÁC ĐỊNH MỐI QUAN HỆ ,TÊN MỐI QUAN HỆ
+-BÙI KHẢ TUẤN MINH:CHUYỂN SANG MÔ HÌNH THỰC THỂ,CHUẨN HÓA DỮ LIỆU 
+5(NGÂN,M.NGUYỆT,THẮNG,M.HUY.T.MINH) Vẽ sơ đồ cơ sở dữ liệu cuối cùng 
+-M.Nguyệt :Triển khai ngôn ngữ truy vấn vào hệ thống cơ sở dữ liệu quan hệ (INSERT INTO / DELETE / UPDATE).
+-Ngân:Triển khai truy vấn cho phép trích xuất thông tin hữu ích (SELECT / GROUP BY/ HAVING / BETWEEN / JOIN / MIN / MAX / SUM / AVG / v.v.).
+-M.Huy :Triển khai ít nhất 3 truy vấn cho phép trích xuất thông tin hữu ích (SELECT / GROUP BY/ HAVING / BETWEEN / JOIN / MIN / MAX / SUM / AVG / v.v.).
+5(NGÂN,M.NGUYỆT,THẮNG,M.HUY.T.MINH) :Triển khai ít nhất một Thủ tục Lưu trữ (Store Procedure) và một Trigger.
